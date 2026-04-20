@@ -1,0 +1,18 @@
+export const symptoms = [
+  { id: 'yellowing', label: 'Yellowing Leaves', emoji: '💛', desc: 'Leaves turning yellow' },
+  { id: 'wilting', label: 'Wilting', emoji: '🥀', desc: 'Plant drooping or wilting' },
+  { id: 'brown_spots', label: 'Brown Spots', emoji: '🟤', desc: 'Brown patches on leaves' },
+  { id: 'black_spots', label: 'Black Spots', emoji: '⚫', desc: 'Dark black lesions' },
+  { id: 'white_powder', label: 'White Powder', emoji: '⚪', desc: 'Powdery white coating' },
+  { id: 'rust', label: 'Rust', emoji: '🟠', desc: 'Orange-brown rust pustules' },
+  { id: 'curling', label: 'Leaf Curling', emoji: '🍃', desc: 'Leaves curling inward' },
+  { id: 'stunted', label: 'Stunted Growth', emoji: '📏', desc: 'Plant not growing' },
+  { id: 'holes', label: 'Holes in Leaves', emoji: '🕳️', desc: 'Insect-eaten holes' },
+  { id: 'mold', label: 'Mold / Fungus', emoji: '🍄', desc: 'Visible mold growth' },
+  { id: 'root_rot', label: 'Root Rot', emoji: '🪱', desc: 'Rotting roots or base' },
+  { id: 'fruit_damage', label: 'Fruit Damage', emoji: '🍎', desc: 'Damaged or rotting fruit' },
+  { id: 'stem_lesions', label: 'Stem Lesions', emoji: '🪵', desc: 'Cracks or spots on stem' },
+  { id: 'drying', label: 'Drying / Necrosis', emoji: '🍂', desc: 'Tissue dying and drying' },
+  { id: 'discoloration', label: 'Discoloration', emoji: '🎨', desc: 'Unusual color changes' },
+  { id: 'insects', label: 'Visible Insects', emoji: '🐛', desc: 'Pests on plant' },
+];
